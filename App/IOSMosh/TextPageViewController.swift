@@ -188,7 +188,7 @@ enum AppTexts {
     static func about(version: String = BuildInfo.version, build: String = BuildInfo.build,
                       sha: String = BuildInfo.gitSHA, fontLicences: String = TerminalFont.licencePage()) -> String {
         """
-        iOS-mosh
+        Pocket Mosh
 
         Version \(version) (\(build)) \(sha)
 

@@ -51,8 +51,8 @@ final class LicencePagesUITests: XCTestCase {
         XCTAssertTrue(page.waitForExistence(timeout: 5))
         let text = (page.value as? String) ?? ""
         XCTAssertTrue(text.hasPrefix("Additional permission under GNU GPL version 3 section 7\n\n"
-                                     + "iOS-mosh is Copyright (C) 2026 Patrick van Staveren. As the copyright "
-                                     + "holder of iOS-mosh's own code"), String(text.prefix(400)))
+                                     + "Pocket Mosh is Copyright (C) 2026 Patrick van Staveren. As the copyright "
+                                     + "holder of Pocket Mosh's own code"), String(text.prefix(400)))
         XCTAssertTrue(text.contains("The Mosh developers are aware that the terms of service that apply to\n"
                                     + "apps distributed via Apple's App Store services may conflict with"),
                       String(text.suffix(900)))

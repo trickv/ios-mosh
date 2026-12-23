@@ -1,6 +1,6 @@
-# iOS-mosh support
+# Pocket Mosh support
 
-iOS-mosh is an iPhone terminal for [mosh](https://mosh.org) sessions. This page is the support
+Pocket Mosh is an iPhone terminal for [mosh](https://mosh.org) sessions. This page is the support
 page of its App Store listing.
 
 ## Getting help, reporting a problem
@@ -74,7 +74,7 @@ you add.
 
 ## Source code and licence
 
-iOS-mosh is free software under the GNU General Public License, version 3 or later
+Pocket Mosh is free software under the GNU General Public License, version 3 or later
 ([LICENSE](LICENSE)). Parts are ported from mosh, which is also GPL version 3.
 
 The source code is at https://github.com/trickv/ios-mosh

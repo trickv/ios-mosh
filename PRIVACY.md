@@ -1,6 +1,6 @@
-# iOS-mosh privacy policy
+# Pocket Mosh privacy policy
 
-Effective 2026-11-24. This policy covers the iPhone app iOS-mosh (App Store bundle
+Effective 2026-11-24. This policy covers the iPhone app Pocket Mosh (App Store bundle
 `us.v9n.ios-mosh`). It describes what the app's code does; the code is in this repository.
 
 ## Summary

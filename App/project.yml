@@ -128,7 +128,7 @@ targets:
           - Fonts/HackNerdFontMono-Bold.ttf
           - Fonts/HackNerdFontMono-Italic.ttf
           - Fonts/HackNerdFontMono-BoldItalic.ttf
-        NSLocalNetworkUsageDescription: iOS-mosh connects to hosts on your local network when you ask it to.
+        NSLocalNetworkUsageDescription: Pocket Mosh connects to hosts on your local network when you ask it to.
     settings:
       base:
         PRODUCT_NAME: IOSMosh
@@ -141,7 +141,7 @@ targets:
       # target settings: XcodeGen's preset sets CODE_SIGN_IDENTITY on the target, and
       # that beats an xcconfig.
       # Debug (simulator, device builds through devicectl) is the separate app
-      # "iOS-mosh Dev" with its own container, hosts and SSH key, so it sits beside
+      # "Pocket Mosh Dev" with its own container, hosts and SSH key, so it sits beside
       # the TestFlight app on the phone. Release (TestFlight archives) keeps the App
       # Store id. No app group, no shared keychain group.
       configs:

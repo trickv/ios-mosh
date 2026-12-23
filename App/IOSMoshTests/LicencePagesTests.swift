@@ -111,8 +111,8 @@ final class LicencePagesTests: XCTestCase {
         XCTAssertEqual(tail, mosh)
         let text = try XCTUnwrap(String(data: data, encoding: .utf8))
         XCTAssertTrue(text.hasPrefix("Additional permission under GNU GPL version 3 section 7\n\n"
-                                     + "iOS-mosh is Copyright (C) 2026 Patrick van Staveren. As the copyright "
-                                     + "holder of iOS-mosh's own code, including the Swift code in this "
+                                     + "Pocket Mosh is Copyright (C) 2026 Patrick van Staveren. As the copyright "
+                                     + "holder of Pocket Mosh's own code, including the Swift code in this "
                                      + "repository that is ported from mosh, I give this additional permission"),
                       String(text.prefix(300)))
         XCTAssertTrue(text.contains("It is reproduced here, unchanged, from the file COPYING.iOS of mosh 1.4.0:\n\n"
@@ -129,7 +129,7 @@ final class LicencePagesTests: XCTestCase {
             "Copyright (C) 2026 Patrick van Staveren. Portions Copyright 2012 Keith Winstein and the "
             + "mosh authors (https://mosh.org), ported from mosh 1.4.0."), about)
         XCTAssertTrue(about.contains("ported from mosh 1.4.0 (https://mosh.org), GPL version 3 or later"))
-        XCTAssertFalse(about.contains("the iOS-mosh authors"))
+        XCTAssertFalse(about.contains("the Pocket Mosh authors"))
         XCTAssertFalse(about.contains("follow mosh"))
         XCTAssertTrue(about.contains("\"GNU General Public License v3\""))
         XCTAssertTrue(about.contains("\"Third-party licences\""))

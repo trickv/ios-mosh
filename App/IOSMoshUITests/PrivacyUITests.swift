@@ -21,10 +21,10 @@ final class PrivacyUITests: XCTestCase {
         XCTAssertTrue(page.waitForExistence(timeout: 5), "the Privacy page")
         XCTAssertTrue(app.navigationBars["Privacy"].exists, "titled Privacy")
         let text = (page.value as? String) ?? ""
-        XCTAssertTrue(text.hasPrefix("The privacy policy of iOS-mosh, as it was when this version was built (the file "
+        XCTAssertTrue(text.hasPrefix("The privacy policy of Pocket Mosh, as it was when this version was built (the file "
                                      + "PRIVACY.md in the source code). Its current version is at "
                                      + "https://github.com/trickv/ios-mosh/blob/main/PRIVACY.md\n\n\n"
-                                     + "# iOS-mosh privacy policy\n"), String(text.prefix(400)))
+                                     + "# Pocket Mosh privacy policy\n"), String(text.prefix(400)))
         XCTAssertTrue(text.contains("- The app collects no data. Nothing you enter or do in the app reaches the developer."),
                       String(text.prefix(1200)))
         XCTAssertTrue(text.contains("**Passwords are not stored.**"))

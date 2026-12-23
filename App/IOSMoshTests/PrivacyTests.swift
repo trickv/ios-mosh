@@ -48,7 +48,7 @@ final class PrivacyTests: XCTestCase {
     func testThePrivacyPageIsTheBundledPolicy() throws {
         let url = try XCTUnwrap(Bundle.main.url(forResource: "PRIVACY", withExtension: "md"), "PRIVACY.md is in the app")
         var file = try String(contentsOf: url, encoding: .utf8)
-        XCTAssertTrue(file.hasPrefix("# iOS-mosh privacy policy\n"), String(file.prefix(100)))
+        XCTAssertTrue(file.hasPrefix("# Pocket Mosh privacy policy\n"), String(file.prefix(100)))
         XCTAssertTrue(file.contains("The app collects no data."))
         while file.last?.isNewline == true { file.removeLast() }
         XCTAssertEqual(PrivacyPolicy.text(), file)
