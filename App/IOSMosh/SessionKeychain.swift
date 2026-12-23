@@ -58,7 +58,7 @@ class SessionKeychain: @unchecked Sendable {
     func store(_ key: Base64Key, for id: SessionID) throws {
         var item = baseQuery
         item[kSecAttrAccount as String] = id.description
-        item[kSecAttrLabel as String] = "iOS-mosh session key"
+        item[kSecAttrLabel as String] = "Pocket Mosh session key"
         item[kSecAttrAccessible as String] = kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly
         item[kSecValueData as String] = Data(key.bytes)
         let status = SecItemAdd(item as CFDictionary, nil)

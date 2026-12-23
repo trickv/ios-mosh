@@ -95,8 +95,8 @@ targets:
       path: IOSMosh/Info.plist
       # XcodeGen writes Info.plist from these keys on every generate.
       properties:
-        # Debug is the separate app "iOS-mosh Dev" (us.v9n.ios-mosh.dev), Release the
-        # TestFlight app "iOS-mosh" (us.v9n.ios-mosh); see the target's configs below.
+        # Debug is the separate app "Pocket Mosh Dev" (us.v9n.ios-mosh.dev), Release the
+        # TestFlight app "Pocket Mosh" (us.v9n.ios-mosh); see the target's configs below.
         CFBundleDisplayName: "$(IOSMOSH_DISPLAY_NAME)"
         # The owner's export compliance answer: no non-exempt encryption (mosh's
         # AES-OCB and SSH are exempt). Every configuration declares it.
@@ -147,11 +147,11 @@ targets:
       configs:
         Debug:
           PRODUCT_BUNDLE_IDENTIFIER: us.v9n.ios-mosh.dev
-          IOSMOSH_DISPLAY_NAME: iOS-mosh Dev
+          IOSMOSH_DISPLAY_NAME: Pocket Mosh Dev
           "CODE_SIGN_IDENTITY[sdk=iphoneos*]": Apple Development
         Release:
           PRODUCT_BUNDLE_IDENTIFIER: us.v9n.ios-mosh
-          IOSMOSH_DISPLAY_NAME: iOS-mosh
+          IOSMOSH_DISPLAY_NAME: Pocket Mosh
           "CODE_SIGN_IDENTITY[sdk=iphoneos*]": Apple Distribution
 
   IOSMoshTests:

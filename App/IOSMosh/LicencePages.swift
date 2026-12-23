@@ -62,7 +62,7 @@ enum LicencePages {
     /// The page "GNU General Public License v3".
     static func gplPage(bundle: Bundle = .main) -> String {
         """
-        iOS-mosh is distributed under the GNU General Public License, version 3 or (at your \
+        Pocket Mosh is distributed under the GNU General Public License, version 3 or (at your \
         option) any later version. This is the full text of version 3.
 
 

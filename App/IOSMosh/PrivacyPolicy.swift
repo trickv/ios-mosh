@@ -21,7 +21,7 @@ enum PrivacyPolicy {
     /// The page: where the policy is online, then the whole file.
     static func page(bundle: Bundle = .main) -> String {
         """
-        The privacy policy of iOS-mosh, as it was when this version was built (the file \
+        The privacy policy of Pocket Mosh, as it was when this version was built (the file \
         PRIVACY.md in the source code). Its current version is at \(url)
 
 

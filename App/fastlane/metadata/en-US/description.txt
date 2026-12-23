@@ -1,4 +1,4 @@
-iOS-mosh is a terminal for mosh (mobile shell) sessions. The session runs on your server, so it is still there after iOS suspends or closes the app.
+Pocket Mosh is a terminal for mosh (mobile shell) sessions. The session runs on your server, so it is still there after iOS suspends or closes the app.
 
 WHAT YOU NEED
 - A server you can log in to over SSH, with an Ed25519 key made by the app or with a password, and an Ed25519 or ECDSA host key.

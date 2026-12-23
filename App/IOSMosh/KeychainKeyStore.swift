@@ -67,7 +67,7 @@ final class KeychainKeyStore: KeyStore, @unchecked Sendable {
         }
         var item = baseQuery
         item[kSecAttrAccount as String] = name
-        item[kSecAttrLabel as String] = "iOS-mosh SSH key \(name)"
+        item[kSecAttrLabel as String] = "Pocket Mosh SSH key \(name)"
         item[kSecAttrGeneric as String] = Data(publicKey.line.utf8)
         item[kSecAttrAccessible as String] = kSecAttrAccessibleWhenUnlockedThisDeviceOnly
         item[kSecValueData as String] = pair.privateKey

@@ -24,7 +24,7 @@ final class PlaceholderViewController: UIViewController {
         surface.onInput = { [weak self] bytes in
             self?.echo(bytes)
         }
-        surface.feed(Array("iOS-mosh \(BuildInfo.summary)\r\nplaceholder: typed keys are echoed\r\n".utf8))
+        surface.feed(Array("Pocket Mosh \(BuildInfo.summary)\r\nplaceholder: typed keys are echoed\r\n".utf8))
 
         if UITestSupport.isUITesting {
             screenText.install(in: view)
