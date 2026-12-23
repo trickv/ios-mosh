@@ -4,6 +4,13 @@ What changed in each TestFlight build of iOS-mosh. The section of the version be
 also the build's "What to Test" text in TestFlight (`App/fastlane/Fastfile` cuts it from here), so
 inside a section each item stays on one line and the text stays plain: no "<", no emoji.
 
+## 0.2.3 (2026-12-23)
+
+The app has a new name: Pocket Mosh.
+
+- The app is renamed from iOS-mosh to Pocket Mosh, because App Review does not allow "iOS" in an app name.
+- Nothing else changes.
+
 ## 0.2.2 (2026-11-25)
 
 The same app as 0.2.1, built from the public source.
